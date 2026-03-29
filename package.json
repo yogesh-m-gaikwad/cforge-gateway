@@ -1,0 +1,36 @@
+{
+  "name": "cforge-gateway",
+  "scripts": {
+    "start": "ts-node src/main.ts"
+  },
+  "version": "1.0.0",
+  "description": "API Gateway",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yogesh-m-gaikwad/cforge-gateway.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yogesh-m-gaikwad/cforge-gateway/issues"
+  },
+  "homepage": "https://github.com/yogesh-m-gaikwad/cforge-gateway#readme",
+  "dependencies": {
+    "@nestjs/common": "^11.1.17",
+    "@nestjs/core": "^11.1.17",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "http-proxy-middleware": "^3.0.5",
+    "jsonwebtoken": "^9.0.3",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
